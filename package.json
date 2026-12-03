@@ -1,0 +1,13 @@
+{
+  "name": "ai-app-rescue-demo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Security audit of a small AI-built invoice app: vulnerable and fixed versions, with exploit tests",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node test/run.mjs",
+    "start:vulnerable": "node vulnerable/server.mjs",
+    "start:fixed": "node fixed/server.mjs"
+  }
+}
